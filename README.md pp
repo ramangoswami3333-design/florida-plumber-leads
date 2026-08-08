@@ -1,0 +1,18 @@
+florida-plumber-leads
+│
+├── app/
+│   ├── page.tsx
+│   ├── login/
+│   ├── signup/
+│   ├── request/
+│   ├── pricing/
+│   ├── dashboard/
+│   └── admin/
+│
+├── components/
+├── lib/
+├── supabase/
+├── public/
+├── .env.example
+├── package.json
+└── README.md
